@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#0b0b0f" };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  const gaId = process.env.NEXT_PUBLIC_GA_ID;
+  const gaId = site.gaId;
   return (
     <html lang="en" className={`${GeistSans.variable} ${GeistMono.variable}`}>
       <body>

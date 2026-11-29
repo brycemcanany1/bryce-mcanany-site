@@ -17,6 +17,8 @@ export const site = {
     "JMU marketing",
     "marketing intern",
   ],
+  // Google Analytics 4 Measurement ID (personal property, "Vercel site" web stream).
+  gaId: process.env.NEXT_PUBLIC_GA_ID || "G-7H96V7DDGJ",
   linkedin: "https://www.linkedin.com/in/bryce-mcanany-5869bb298/",
   // Paste the Formspree form ID here (or set NEXT_PUBLIC_FORMSPREE_ID in Vercel).
   formspreeId: process.env.NEXT_PUBLIC_FORMSPREE_ID || "",
