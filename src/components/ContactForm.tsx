@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { sendGAEvent } from "@next/third-parties/google";
 import { site } from "@/lib/site";
 
 const field =
@@ -34,7 +33,7 @@ export default function ContactForm() {
     if (res?.ok) {
       setStatus("sent");
       // Tracked as a key event in GA4.
-      sendGAEvent("event", "generate_lead", { form: "contact" });
+      (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.("event", "generate_lead", { form: "contact" });
       form.reset();
     } else {
       setStatus("error");

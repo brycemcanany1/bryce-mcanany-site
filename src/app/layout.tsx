@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
-import { GoogleAnalytics } from "@next/third-parties/google";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { MotionProvider } from "@/components/MotionPref";
@@ -34,6 +33,19 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   const gaId = site.gaId;
   return (
     <html lang="en" className={`${GeistSans.variable} ${GeistMono.variable}`}>
+      <head>
+        {/* Standard Google tag, placed in the head so Search Console can verify ownership through GA4. */}
+        {gaId && (
+          <>
+            <script async src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`} />
+            <script
+              dangerouslySetInnerHTML={{
+                __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${gaId}');`,
+              }}
+            />
+          </>
+        )}
+      </head>
       <body>
         <MotionProvider>
         <a
@@ -47,7 +59,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Footer />
         </MotionProvider>
       </body>
-      {gaId && <GoogleAnalytics gaId={gaId} />}
     </html>
   );
 }
