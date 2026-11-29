@@ -21,7 +21,7 @@ export const site = {
   gaId: process.env.NEXT_PUBLIC_GA_ID || "G-7H96V7DDGJ",
   linkedin: "https://www.linkedin.com/in/bryce-mcanany-5869bb298/",
   // Paste the Formspree form ID here (or set NEXT_PUBLIC_FORMSPREE_ID in Vercel).
-  formspreeId: process.env.NEXT_PUBLIC_FORMSPREE_ID || "",
+  formspreeId: process.env.NEXT_PUBLIC_FORMSPREE_ID || "xbgoenjv",
   // Paste the YouTube video ID (the part after v=) once the video is uploaded.
   youtubeId: process.env.NEXT_PUBLIC_YOUTUBE_ID || "",
   resumePath: "/resume.pdf",
