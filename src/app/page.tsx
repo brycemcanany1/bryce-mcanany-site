@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import FlipCard from "@/components/FlipCard";
 import HomeHero from "@/components/HomeHero";
 import Loader from "@/components/Loader";
 import Typewriter from "@/components/Typewriter";
@@ -25,10 +25,48 @@ const stats = [
 ];
 
 const trip = [
-  { src: photos.symiSunset, alt: "Boats in the harbor of Gialos on Symi at sunset", place: "Symi" },
-  { src: photos.patmos, alt: "Waterfront monument and flags in Skala, the port town of Patmos", place: "Patmos" },
-  { src: photos.symiFlags, alt: "Greek flags and the flag of Archangel Michael over a stone bridge in Gialos, Symi", place: "Symi" },
-  { src: photos.symiNight, alt: "The harbor of Gialos on Symi lit up at night under a full moon", place: "Symi at night" },
+  {
+    src: photos.symiSunset,
+    alt: "Boats in the harbor of Gialos on Symi at sunset",
+    place: "Symi",
+    country: "Greece",
+    story: "The harbor of Gialos at sunset. Symi's colorful houses stacked up the hillside make it one of the most photographed harbors in the Dodecanese, a reminder that a place's look alone can be its strongest marketing.",
+  },
+  {
+    src: photos.patmos,
+    alt: "Waterfront monument and flags in Skala, the port town of Patmos",
+    place: "Patmos",
+    country: "Greece",
+    story: "Skala, the port town of Patmos, where John the Apostle is said to have written the Book of Revelation. The yellow flag of the Greek Orthodox Church flies next to the Greek flag, and that history shapes how the whole island presents itself.",
+  },
+  {
+    src: photos.symiFlags,
+    alt: "Greek flags and the flag of Archangel Michael over a stone bridge in Gialos, Symi",
+    place: "Gialos",
+    country: "Greece",
+    story: "Beside the Greek flags flies the flag of Archangel Michael of Panormitis, Symi's patron saint. Seeing a local saint flown next to the national flag showed how closely local identity and faith are tied together here.",
+  },
+  {
+    src: photos.symiNight,
+    alt: "The harbor of Gialos on Symi lit up at night under a full moon",
+    place: "Symi at night",
+    country: "Greece",
+    story: "The same harbor after dark. Seeing Symi at sunset and again at night showed how much the island changes once the lights come on along the hillside.",
+  },
+  {
+    src: photos.kilic,
+    alt: "JMU study abroad group in red hats waving on a floating platform at the Kilic fish farm",
+    place: "Kilic",
+    country: "Bodrum, Turkey",
+    story: "A behind the scenes visit to Kilic, one of the largest fish farms in the world. We got to see how a global industry leader runs its operation, out on the water where the work actually happens.",
+  },
+  {
+    src: photos.globalDukes,
+    alt: "JMU study abroad group holding a JMU Global Dukes banner at the Bodrum Chamber of Commerce",
+    place: "Bodrum",
+    country: "Turkey",
+    story: "Our JMU Global Dukes group at the Bodrum Chamber of Commerce. In Bodrum, haggling was normal even at corner stores, and shop workers stood out front all day inviting people in, a completely different approach than Greece.",
+  },
 ];
 
 export default function Home() {
@@ -129,15 +167,11 @@ export default function Home() {
           </div>
           <HomeCrystal />
         </div>
-        <ul tabIndex={0} aria-label="Study abroad photos (scrolls sideways)" className="mt-16 flex gap-5 overflow-x-auto px-6 pb-24 md:px-[max(1.5rem,calc((100vw-72rem)/2+1.5rem))]">
+        <p className="label mx-auto mt-14 max-w-6xl px-6 text-muted">Tap a card to flip it and read the story</p>
+        <ul aria-label="Study abroad photos (scrolls sideways)" className="mt-5 flex gap-5 overflow-x-auto px-6 pb-24 pt-1 md:px-[max(1.5rem,calc((100vw-72rem)/2+1.5rem))]">
           {trip.map((t) => (
-            <li key={t.alt} className="w-64 shrink-0 md:w-72">
-              <figure>
-                <div className="relative aspect-[3/4] overflow-hidden rounded-2xl border border-line">
-                  {t.src && <Image src={t.src} alt={t.alt} fill sizes="300px" className="object-cover" />}
-                </div>
-                <figcaption className="label mt-3 text-muted">{t.place}, Greece</figcaption>
-              </figure>
+            <li key={t.alt}>
+              {t.src && <FlipCard src={t.src} alt={t.alt} place={t.place} country={t.country} story={t.story} />}
             </li>
           ))}
         </ul>
