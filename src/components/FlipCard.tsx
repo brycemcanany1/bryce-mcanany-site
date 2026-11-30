@@ -30,7 +30,6 @@ export default function FlipCard({
         type="button"
         onClick={() => setFlipped((f) => !f)}
         aria-pressed={flipped}
-        aria-label={flipped ? `${place}, ${country}. Showing the story. Press to see the photo again.` : `${place}, ${country}. Press to read the story behind this photo.`}
         className="group relative block aspect-[3/4] w-full rounded-2xl [perspective:1200px]"
       >
         <span
@@ -47,7 +46,7 @@ export default function FlipCard({
             <span className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-ink/90 to-transparent px-4 pb-4 pt-10 text-left">
               <span className="label text-fg">{place}</span>
               <span className="flex items-center gap-1.5 rounded-full bg-ink/70 px-3 py-1.5 text-xs text-fg backdrop-blur">
-                <RotateCw aria-hidden="true" className="h-3.5 w-3.5" /> Flip
+                <RotateCw aria-hidden="true" className="h-3.5 w-3.5" /> Flip<span className="sr-only"> to read the story</span>
               </span>
             </span>
           </span>
