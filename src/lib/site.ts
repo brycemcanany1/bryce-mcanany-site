@@ -15,7 +15,7 @@ export const site = {
     "Google Analytics 4",
     "James Madison University",
     "JMU marketing",
-    "marketing intern",
+    "digital marketing associate",
   ],
   // Google Analytics 4 Measurement ID (personal property, "Vercel site" web stream).
   gaId: process.env.NEXT_PUBLIC_GA_ID || "G-7H96V7DDGJ",
@@ -55,11 +55,12 @@ export const nav: NavItem[] = [
 // Photos. When a value is null, a labeled placeholder shows instead,
 // so the site still builds before every photo is added.
 export const photos = {
-  headshot: null as string | null, // add /images/headshot.jpg
-  contact: null as string | null, // add /images/contact.jpg
-  presenting: null as string | null, // add /images/presenting.jpg
-  kosGroup: null as string | null, // add /images/kos-group.jpg
-  bodrum: null as string | null, // add /images/bodrum.jpg
+  headshot: "/images/headshot.jpg" as string | null,
+  contact: "/images/headshot.jpg" as string | null,
+  presenting: "/images/presenting.jpg" as string | null,
+  lacrosse: "/images/lacrosse.jpg" as string | null,
+  kilic: "/images/kilic-fish-farm.jpg" as string | null,
+  globalDukes: "/images/global-dukes-bodrum.jpg" as string | null,
   symiSunset: "/images/symi-harbor-sunset.jpg",
   symiNight: "/images/symi-harbor-night.jpg",
   symiFlags: "/images/symi-gialos-flags.jpg",

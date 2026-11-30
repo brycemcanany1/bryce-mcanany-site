@@ -62,7 +62,7 @@ export default function Home() {
             <Reveal delay={0.1}>
               <Photo
                 src={photos.headshot}
-                alt="Professional headshot of Bryce McAnany in a navy suit, smiling outdoors"
+                alt="Professional headshot of Bryce McAnany smiling, wearing a navy blazer, white shirt, and red tie"
                 placeholder="Add headshot: public/images/headshot.jpg"
               />
             </Reveal>
@@ -92,7 +92,7 @@ export default function Home() {
           <div className="grid gap-5 md:grid-cols-2">
             {[
               { n: "01", href: "/portfolio/class-projects", t: "Class projects", d: "Analytics, IMC, consumer behavior, and social strategy work from JMU." },
-              { n: "02", href: "/portfolio/internship", t: "PSB internship", d: "GA4, account audits, owner reporting, and my final presentation." },
+              { n: "02", href: "/portfolio/internship", t: "Premium Service Brands", d: "From intern to associate: GA4 audits, location reporting, and my final presentation." },
             ].map((c) => (
               <Reveal key={c.n}>
                 <Link href={c.href} className="group block rounded-2xl bg-paper-ink p-8 text-fg transition-transform hover:-translate-y-1">

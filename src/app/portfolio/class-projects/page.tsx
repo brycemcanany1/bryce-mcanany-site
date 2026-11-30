@@ -5,31 +5,31 @@ import { pageMeta } from "@/lib/site";
 export const metadata = pageMeta(
   "/portfolio/class-projects",
   "JMU Class Projects",
-  "Marketing class projects by Bryce McAnany at James Madison University, including a Buhi Supply Co. analytics simulation, a Shenandoah Caverns IMC campaign, and a social media strategy for a local nonprofit."
+  "Marketing class projects by Bryce McAnany at James Madison University, including Buhi Supply Co. customer segmentation, a Shenandoah Caverns IMC campaign, cross-cultural consumer research, and a nonprofit social media strategy."
 );
 
 // Each project needs a descriptive paragraph (rubric). Add a link or image per project when you have one.
 const projects = [
   {
-    course: "MKTG 482 · Marketing Analytics",
-    title: "Buhi Supply Co. analytics simulation",
-    tags: ["Segmentation", "k-means clustering", "A/B testing"],
-    body: "Using the Stukent platform, I worked through a full analytics simulation for Buhi Supply Co., a bag and backpack retailer. I segmented customers with k-means clustering, ran A/B tests, analyzed landing page performance, and wrote segmentation reports recommending where the brand should focus. It was the class that showed me how much better marketing decisions get when they start with data.",
+    course: "MKTG 482 · Marketing Analytics · Spring 2026",
+    title: "Customer segmentation for Buhi Supply Co.",
+    tags: ["k-means clustering", "Segmentation", "Email marketing"],
+    body: "For Buhi Supply Co., a bag and backpack retailer, I applied k-means cluster analysis to customer survey data to identify and profile distinct segments based on purchasing behavior and demographics. I turned those insights into segment profiles with targeted email marketing recommendations for each buyer group, and analyzed promotional messaging data to find the top performing categories by conversion rate.",
   },
   {
-    course: "IMC Campaign",
-    title: "Shenandoah Caverns integrated marketing campaign",
-    tags: ["IMC", "Targeting", "Media planning"],
-    body: "Our team built an integrated marketing communications campaign for Shenandoah Caverns on a medium budget. We targeted two audiences, Active Suburban Families and Adventurous Young Adults, and planned messaging and channels for each so the campaign spoke to both without losing a consistent brand voice.",
+    course: "MKTG 384 · Integrated Marketing Communications · Spring 2026",
+    title: "IMC campaign for Shenandoah Caverns",
+    tags: ["IMC", "Paid, earned, owned media", "Budgeting"],
+    body: "Working as part of an agency style team, we built a full integrated marketing communications plan for a real client, Shenandoah Caverns. After researching two key audience segments, Active Suburban Families and Adventurous Young Adults, I helped develop digital and social media recommendations across paid, earned, and owned channels, and supported the campaign rationale, budget allocation, content calendars, and performance measurement plan.",
   },
   {
-    course: "MKTG 385 · Consumer Behavior",
-    title: "Cross-cultural values: U.S., Greece, and Turkey",
-    tags: ["Hofstede", "Cultural values", "Research"],
-    body: "Taken during my study abroad program, this project compared the United States, Greece, and Turkey on competitive versus cooperative and masculine versus feminine cultural values. Using Hofstede's dimensions and what we observed firsthand, I explored how those differences should change the way a brand tells its story in each market.",
+    course: "MKTG 385 · Cross-Cultural Consumer Behavior · Summer 2026",
+    title: "Consumer behavior across Greece and Turkey",
+    tags: ["Field research", "Service encounters", "Cultural values"],
+    body: "During my study abroad program led by Professor Tim Ozcan and Professor Eliz Ozcan, I documented and analyzed service encounters across multiple industries in the Greek islands and Bodrum, Turkey to find cross-cultural gaps in customer experience. I compared the United States, Greece, and Turkey on competitive versus cooperative and masculine versus feminine values, and presented the findings before and after the trip.",
   },
   {
-    course: "MKTG 410 · Social Media Marketing",
+    course: "MKTG 410 · Social Media Marketing · Fall 2026",
     title: "Social media strategy for the Humane Society of Shenandoah County",
     tags: ["Platform strategy", "Content pillars", "Nonprofit"],
     body: "For a real nonprofit client, our team built a social media strategy for the Humane Society of Shenandoah County, an all volunteer, foster based organization. I helped define the platform strategy across Facebook, Instagram, TikTok, and X, and developed content pillar and evergreen content ideas focused on recruiting fosters and explaining their spay and neuter programs.",

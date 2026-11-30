@@ -58,7 +58,7 @@ export default function Footer() {
         </div>
       </div>
       <p className="border-t border-line px-6 py-6 text-center text-xs text-muted">
-        © {new Date().getFullYear()} Bryce McAnany. All photos are my own unless noted.
+        © {new Date().getFullYear()} Bryce McAnany. Photos taken by me or by friends and classmates, used with permission.
       </p>
     </footer>
   );

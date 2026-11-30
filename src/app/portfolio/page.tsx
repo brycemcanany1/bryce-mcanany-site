@@ -18,7 +18,7 @@ export default function Portfolio() {
             Work from the classroom <span className="text-gradient">and the real world.</span>
           </>
         }
-        intro="My portfolio is split into two parts: projects from my JMU marketing classes, and the analytics work I've done as an intern at Premium Service Brands."
+        intro="My portfolio is split into two parts: projects from my JMU marketing classes, and the analytics work I've done at Premium Service Brands, first as an intern and now as a Digital Marketing Associate."
         glow="from-accent/45 via-accent-2/25"
       />
       <Section>
@@ -30,9 +30,9 @@ export default function Portfolio() {
             </LinkCard>
           </Reveal>
           <Reveal delay={0.1}>
-            <LinkCard level="h2" href="/portfolio/internship" title="Premium Service Brands Internship">
-              GA4 setup across franchise brands, a marketing account audit, a YouTube playbook for owners, and my
-              final presentation, From Audit to Action.
+            <LinkCard level="h2" href="/portfolio/internship" title="Premium Service Brands">
+              From intern to Digital Marketing Associate: GTM and GA4 audits, account recovery, a YouTube playbook
+              for owners, and my final presentation, From Audit to Action.
             </LinkCard>
           </Reveal>
         </div>

@@ -130,7 +130,7 @@ export default function StudyAbroad() {
         <div className="grid gap-6 md:grid-cols-2">
           <Reveal>
             <LinkCard href="/study-abroad/greek-islands" title="The Greek Islands">
-              Kos, Patmos, Symi, and the rest of the islands we explored by boat.
+              Patmos, Symi, and the rest of the islands we explored by boat.
             </LinkCard>
           </Reveal>
           <Reveal delay={0.1}>

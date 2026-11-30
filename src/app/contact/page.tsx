@@ -28,7 +28,7 @@ export default function Contact() {
           <Reveal>
             <Photo
               src={photos.contact}
-              alt="Professional photo of Bryce McAnany"
+              alt="Professional headshot of Bryce McAnany smiling, wearing a navy blazer, white shirt, and red tie"
               placeholder="Add professional photo: public/images/contact.jpg"
             />
             <a

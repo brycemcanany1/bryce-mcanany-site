@@ -5,17 +5,10 @@ import { pageMeta, photos } from "@/lib/site";
 export const metadata = pageMeta(
   "/study-abroad/greek-islands",
   "The Greek Islands",
-  "Photos and stories from Bryce McAnany's study abroad trip through the Greek islands, including Kos, Patmos, and Symi."
+  "Photos and stories from Bryce McAnany's study abroad trip through the Greek islands, including Patmos and Symi."
 );
 
 const stops = [
-  {
-    place: "Kos",
-    src: photos.kosGroup,
-    placeholder: "Add Kos photo: public/images/kos-group.jpg",
-    alt: "Bryce and fellow JMU students posing at the I love Kos sign on the harbor in Kos, Greece",
-    text: "Our group at the I love Kos sign, a spot almost every visitor stops to photograph. It was a fun reminder of how a simple, recognizable landmark becomes free marketing, since every tourist who posts a picture here promotes Kos to everyone who follows them.",
-  },
   {
     place: "Patmos",
     src: photos.patmos,
@@ -55,7 +48,7 @@ export default function GreekIslands() {
             <li key={s.place}>
               <div className={`grid items-center gap-10 md:grid-cols-2 ${i % 2 ? "md:[&>*:first-child]:order-2" : ""}`}>
                 <Reveal>
-                  <Photo src={s.src} alt={s.alt} placeholder={s.placeholder} aspect="aspect-[4/5]" />
+                  <Photo src={s.src} alt={s.alt} aspect="aspect-[4/5]" />
                 </Reveal>
                 <Reveal delay={0.1}>
                   <p className="font-mono text-sm text-accent">0{i + 1}</p>

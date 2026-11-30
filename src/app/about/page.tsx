@@ -5,31 +5,42 @@ import { pageMeta, photos } from "@/lib/site";
 export const metadata = pageMeta(
   "/about",
   "About Me",
-  "The story behind Bryce McAnany: growing up in Warrenton, Virginia, studying Marketing at James Madison University, and finding a passion for digital analytics."
+  "The story behind Bryce McAnany: growing up playing football and lacrosse in Warrenton, Virginia, studying Marketing at James Madison University, and building a career in digital marketing."
 );
 
-// TODO (Bryce): replace the bracketed notes with your own details so this reads in your voice.
 const chapters = [
   {
     label: "Where it started",
     title: "Growing up in Warrenton, Virginia",
-    body: "I grew up in Warrenton, a small town in Northern Virginia where everybody seems to know everybody. [Add a detail here: a sport you played, a job you had, or the moment you first got curious about why people buy what they buy.]",
+    body: "Sports shaped me more than anything else growing up. I played football for about seven years and lacrosse for ten, and some of my best friends today are people I met on those teams. Being part of a team taught me how to show up for the people around me, take coaching, and keep working when things don't go my way.",
   },
   {
     label: "Finding my lane",
     title: "Marketing at James Madison University",
-    body: "At JMU I chose Marketing with a concentration in Digital Marketing. Classes like Marketing Analytics showed me that the best marketing decisions start with good data, from segmenting customers with k-means clustering to running A/B tests on landing pages. That's when analytics went from a class requirement to something I actually wanted to get good at.",
+    body: "At JMU I chose Marketing with a concentration in Digital Marketing. Classes like Marketing Analytics showed me that the best marketing decisions start with good data, from segmenting customers with k-means clustering to finding the promotions that actually convert. That's when analytics went from a class requirement to something I wanted to get really good at.",
   },
   {
     label: "Seeing it in the real world",
     title: "Studying marketing in Greece and Turkey",
-    body: "In the summer of 2026 I spent three weeks studying consumer behavior and services marketing across ten Greek islands and Bodrum, Turkey. What worked in Greece didn't always work in Turkey, and that taught me to start with the audience and let the numbers confirm it.",
+    body: "In the summer of 2026 I spent three weeks studying cross-cultural consumer behavior across the Greek islands and Bodrum, Turkey. What worked in Greece didn't always work in Turkey, and that taught me to start with the audience and let the numbers confirm it.",
   },
   {
     label: "Doing the work",
-    title: "Analytics at Premium Service Brands",
-    body: "That same summer I joined Premium Service Brands as a Digital Marketing Intern. I connected GA4 across the company's franchise brands, audited and recovered lost marketing account logins, and built a YouTube strategy guide for franchise owners. The team asked me to stay on part time through my senior year, which I'm still doing today.",
+    title: "From intern to associate at Premium Service Brands",
+    body: "That same summer I joined Premium Service Brands as a Digital Marketing Intern, auditing analytics, marketing accounts, and social media across the company's franchise brands. In August 2026 I moved into a Digital Marketing Associate role, where I build GA4 reports for individual locations and work under the Vice President of Marketing on day to day strategy.",
   },
+  {
+    label: "Outside the office",
+    title: "Still on the field",
+    body: "I still play lacrosse in a local men's league in the summer. At JMU I've served as Recruitment Chair and now Risk Management Chair for Theta Chi, where I helped recruit more than 50 new members and earned the Phil S. Randall Award for recruitment excellence.",
+  },
+];
+
+const certifications = [
+  "Google Analytics Certification",
+  "Google Ads Search Professional Certification",
+  "HubSpot Digital Marketing Certification",
+  "Stukent Marketing Analytics Simternship Certificate",
 ];
 
 export default function About() {
@@ -50,10 +61,10 @@ export default function About() {
           <div className="md:sticky md:top-28 md:self-start">
             <Reveal>
               <Photo
-                src={photos.kosGroup}
-                alt="Bryce and fellow JMU students posing at the I love Kos sign on the harbor in Kos, Greece"
-                placeholder="Add a personal photo: public/images/kos-group.jpg"
-                caption="With fellow JMU students on the harbor in Kos, Greece."
+                src={photos.lacrosse}
+                alt="Bryce in lacrosse gear, holding his stick on a lit turf field at night"
+                aspect="aspect-square"
+                caption="Getting ready for a game in my summer men's lacrosse league. Photo by a friend."
               />
             </Reveal>
           </div>
@@ -77,10 +88,24 @@ export default function About() {
 
       <Section className="pt-0">
         <Reveal className="rounded-3xl border border-line bg-surface p-10 md:p-14">
+          <h2 className="text-2xl font-semibold md:text-4xl">Certifications</h2>
+          <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+            {certifications.map((c) => (
+              <li key={c} className="rounded-2xl border border-line px-5 py-4 text-muted">
+                {c}
+              </li>
+            ))}
+          </ul>
+        </Reveal>
+      </Section>
+
+      <Section className="pt-0">
+        <Reveal className="rounded-3xl border border-line bg-surface p-10 md:p-14">
           <h2 className="text-2xl font-semibold md:text-4xl">What I&apos;m looking for</h2>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted">
-            [Add the roles you&apos;re targeting, for example: entry level digital marketing or marketing analytics
-            roles starting after graduation in May 2027.]
+            I&apos;m looking for entry level digital marketing roles, like a Digital Marketing Analyst or Digital
+            Marketing Associate, starting after I graduate in May 2027. Long term, my goal is to grow into a Digital
+            Marketing Specialist once I&apos;ve built up the experience.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Button href="/portfolio">See my portfolio</Button>
