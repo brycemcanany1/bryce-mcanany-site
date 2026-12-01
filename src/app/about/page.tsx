@@ -12,26 +12,53 @@ const chapters = [
   {
     label: "Where it started",
     title: "Growing up in Warrenton, Virginia",
+    photo: {
+      src: photos.youthSports ?? photos.lacrosse,
+      alt: "Bryce in lacrosse gear, holding his stick on a lit turf field at night",
+      caption: "Lacrosse has been part of my life for ten years. Photo by a friend.",
+      aspect: "aspect-square",
+    },
     body: "Sports shaped me more than anything else growing up. I played football for about seven years and lacrosse for ten, and some of my best friends today are people I met on those teams. Being part of a team taught me how to show up for the people around me, take coaching, and keep working when things don't go my way.",
   },
   {
     label: "Finding my lane",
     title: "Marketing at James Madison University",
+    photo: photos.jmu
+      ? { src: photos.jmu, alt: "Bryce at James Madison University", caption: "At JMU.", aspect: "aspect-[4/5]" }
+      : null,
     body: "At JMU I chose Marketing with a concentration in Digital Marketing. Classes like Marketing Analytics showed me that the best marketing decisions start with good data, from segmenting customers with k-means clustering to finding the promotions that actually convert. That's when analytics went from a class requirement to something I wanted to get really good at.",
   },
   {
     label: "Seeing it in the real world",
     title: "Studying marketing in Greece and Turkey",
+    photo: {
+      src: photos.globalDukes,
+      alt: "Bryce and the JMU study abroad group holding a JMU Global Dukes banner at the Bodrum Chamber of Commerce",
+      caption: "Our JMU Global Dukes group at the Bodrum Chamber of Commerce. Photo by a classmate.",
+      aspect: "aspect-[3/2]",
+    },
     body: "In the summer of 2026 I spent three weeks studying cross-cultural consumer behavior across the Greek islands and Bodrum, Turkey. What worked in Greece didn't always work in Turkey, and that taught me to start with the audience and let the numbers confirm it.",
   },
   {
     label: "Doing the work",
     title: "From intern to associate at Premium Service Brands",
+    photo: {
+      src: photos.presenting,
+      alt: "Bryce presenting his final internship project, From Audit to Action, to the Premium Service Brands team",
+      caption: "Presenting From Audit to Action at the end of my internship. Photo used with permission.",
+      aspect: "aspect-[4/5]",
+    },
     body: "That same summer I joined Premium Service Brands as a Digital Marketing Intern, auditing analytics, marketing accounts, and social media across the company's franchise brands. In August 2026 I moved into a Digital Marketing Associate role, where I build GA4 reports for individual locations and work under the Vice President of Marketing on day to day strategy.",
   },
   {
     label: "Outside the office",
     title: "Still on the field",
+    photo: {
+      src: photos.thetaChi,
+      alt: "Bryce and four of his Theta Chi roommates in blazers and cowboy hats before a fraternity horse derby event",
+      caption: "With my roommates before a Theta Chi derby event. Photo by a friend.",
+      aspect: "aspect-[4/5]",
+    },
     body: "I still play lacrosse in a local men's league in the summer. At JMU I've served as Recruitment Chair and now Risk Management Chair for Theta Chi, where I helped recruit more than 50 new members and earned the Phil S. Randall Award for recruitment excellence.",
   },
 ];
@@ -57,33 +84,25 @@ export default function About() {
       />
 
       <Section>
-        <div className="grid gap-16 md:grid-cols-[0.8fr_1.2fr]">
-          <div className="md:sticky md:top-28 md:self-start">
-            <Reveal>
-              <Photo
-                src={photos.lacrosse}
-                alt="Bryce in lacrosse gear, holding his stick on a lit turf field at night"
-                aspect="aspect-square"
-                caption="Getting ready for a game in my summer men's lacrosse league. Photo by a friend."
-              />
-            </Reveal>
-          </div>
-          <ol className="relative space-y-14 border-l border-line pl-8">
-            {chapters.map((c, i) => (
-              <li key={c.title} className="relative">
-                <span
-                  aria-hidden="true"
-                  className="absolute -left-[41px] top-1 h-4 w-4 rounded-full border-2 border-accent bg-ink"
-                />
-                <Reveal delay={i * 0.05}>
+        <ol className="space-y-24 md:space-y-32">
+          {chapters.map((c, i) => (
+            <li key={c.title}>
+              <div className={`grid items-center gap-10 ${c.photo ? "md:grid-cols-2" : ""}`}>
+                {c.photo && c.photo.src && (
+                  <Reveal className={i % 2 ? "md:order-2" : ""}>
+                    <Photo src={c.photo.src} alt={c.photo.alt} caption={c.photo.caption} aspect={c.photo.aspect} />
+                  </Reveal>
+                )}
+                <Reveal delay={0.1} className={c.photo ? "" : "max-w-3xl"}>
+                  <p className="font-mono text-sm text-accent">0{i + 1}</p>
                   <Eyebrow>{c.label}</Eyebrow>
-                  <h2 className="text-2xl font-semibold md:text-3xl">{c.title}</h2>
-                  <p className="mt-4 text-lg leading-relaxed text-muted">{c.body}</p>
+                  <h2 className="text-3xl font-semibold tracking-tight md:text-4xl">{c.title}</h2>
+                  <p className="mt-5 text-lg leading-relaxed text-muted">{c.body}</p>
                 </Reveal>
-              </li>
-            ))}
-          </ol>
-        </div>
+              </div>
+            </li>
+          ))}
+        </ol>
       </Section>
 
       <Section className="pt-0">

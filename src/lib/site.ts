@@ -59,6 +59,10 @@ export const photos = {
   contact: "/images/headshot.jpg" as string | null,
   presenting: "/images/presenting.jpg" as string | null,
   lacrosse: "/images/lacrosse.jpg" as string | null,
+  thetaChi: "/images/theta-chi-derby.jpg" as string | null,
+  // TODO: add a JMU photo (public/images/jmu.jpg) and a youth sports photo when Bryce sends them.
+  jmu: null as string | null,
+  youthSports: null as string | null,
   kilic: "/images/kilic-fish-farm.jpg" as string | null,
   globalDukes: "/images/global-dukes-bodrum.jpg" as string | null,
   symiSunset: "/images/symi-harbor-sunset.jpg",

@@ -106,7 +106,7 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-        <MotionToggle className="hidden sm:inline-flex" />
+        <span className="hidden sm:inline-flex"><MotionToggle /></span>
         <button
           type="button"
           className="rounded-full p-2 lg:hidden"

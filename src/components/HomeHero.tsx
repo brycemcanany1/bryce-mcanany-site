@@ -13,9 +13,9 @@ const PersonaScene = dynamic(() => import("@/components/three/scenes").then((m) 
 
 // The three core attributes from my brand audit, each with its own 3D object.
 const personas = [
-  { key: "analyst", label: "Analyst", Icon: BarChart3, line: "The Analyst", blurb: "I turn messy marketing data into clear next steps. Right now that means GA4 and reporting for a multi-brand home services franchisor." },
-  { key: "traveler", label: "Traveler", Icon: Compass, line: "The Traveler", blurb: "Three weeks, ten Greek islands, and a week in Turkey taught me to start with the audience before the message." },
-  { key: "teammate", label: "Teammate", Icon: Users, line: "The Teammate", blurb: "My best work has come from groups: class teams, client projects, and the marketing team at Premium Service Brands." },
+  { key: "analyst", label: "Analyst", Icon: BarChart3, line: "Digital marketing analyst.", blurb: "I turn messy marketing data into clear next steps. Right now that means GA4 and reporting for a multi-brand home services franchisor." },
+  { key: "traveler", label: "Traveler", Icon: Compass, line: "Global perspective.", blurb: "Three weeks, ten Greek islands, and a week in Turkey taught me to start with the audience before the message." },
+  { key: "teammate", label: "Teammate", Icon: Users, line: "Trusted teammate.", blurb: "My best work has come from groups: class teams, client projects, and the marketing team at Premium Service Brands." },
 ];
 
 export default function HomeHero() {
@@ -120,7 +120,7 @@ export default function HomeHero() {
             as="p"
             lines={[p.line]}
             speed={60}
-            className="display text-3xl text-accent md:text-5xl"
+            className="display max-w-lg text-3xl text-accent md:text-5xl"
           />
           <p className="mt-6 max-w-md text-lg leading-relaxed text-muted">{p.blurb}</p>
         </div>
