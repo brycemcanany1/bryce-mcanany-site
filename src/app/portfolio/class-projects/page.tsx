@@ -1,6 +1,7 @@
 import ShareButtons from "@/components/ShareButtons";
 import { Button, Eyebrow, PageHeader, Reveal, Section } from "@/components/ui";
-import { pageMeta } from "@/lib/site";
+import Image from "next/image";
+import { pageMeta, site } from "@/lib/site";
 
 export const metadata = pageMeta(
   "/portfolio/class-projects",
@@ -8,8 +9,17 @@ export const metadata = pageMeta(
   "Marketing class projects by Bryce McAnany at James Madison University, including Buhi Supply Co. customer segmentation, a Shenandoah Caverns IMC campaign, cross-cultural consumer research, and a nonprofit social media strategy."
 );
 
-// Each project needs a descriptive paragraph (rubric). Add a link or image per project when you have one.
-const projects = [
+// Each project needs a descriptive paragraph (rubric). Image and link are optional.
+type Project = {
+  course: string;
+  title: string;
+  tags: string[];
+  body: string;
+  image?: { src: string; alt: string; width: number; height: number; caption: string };
+  link?: { href: string; label: string };
+};
+
+const projects: Project[] = [
   {
     course: "MKTG 482 · Marketing Analytics · Spring 2026",
     title: "Customer segmentation for Buhi Supply Co.",
@@ -21,6 +31,14 @@ const projects = [
     title: "IMC campaign for Shenandoah Caverns",
     tags: ["IMC", "Paid, earned, owned media", "Budgeting"],
     body: "Working as part of an agency style team, we built a full integrated marketing communications plan for a real client, Shenandoah Caverns. After researching two key audience segments, Active Suburban Families and Adventurous Young Adults, I helped develop digital and social media recommendations across paid, earned, and owned channels, and supported the campaign rationale, budget allocation, content calendars, and performance measurement plan.",
+    image: {
+      src: "/images/imc-shenandoah-caverns.jpg",
+      alt: "Cover slide of the Shenandoah Caverns IMC plan, showing cave formations and the text Spring 2026, Professor Canessa Collins",
+      width: 402,
+      height: 280,
+      caption: "Cover of our IMC plan for Shenandoah Caverns.",
+    },
+    link: { href: `${site.linkedin}details/projects/`, label: "View the full project on LinkedIn" },
   },
   {
     course: "MKTG 385 · Cross-Cultural Consumer Behavior · Summer 2026",
@@ -32,7 +50,14 @@ const projects = [
     course: "MKTG 410 · Social Media Marketing · Fall 2026",
     title: "Social media strategy for the Humane Society of Shenandoah County",
     tags: ["Platform strategy", "Content pillars", "Nonprofit"],
-    body: "For a real nonprofit client, our team built a social media strategy for the Humane Society of Shenandoah County, an all volunteer, foster based organization. I helped define the platform strategy across Facebook, Instagram, TikTok, and X, and developed content pillar and evergreen content ideas focused on recruiting fosters and explaining their spay and neuter programs.",
+    body: "For a real nonprofit client, our team built a social media strategy for the Humane Society of Shenandoah County, an all volunteer, foster based organization. I helped define the platform strategy across Facebook, Instagram, TikTok, and X, and developed content pillar and evergreen content ideas focused on recruiting fosters and explaining their spay and neuter programs. We also had to create mock up designs, like the holiday giving graphic shown here, and go through the process of seeing how each post would look across different social channels using Meta Business Suite.",
+    image: {
+      src: "/images/hssc-holiday-giving.jpg",
+      alt: "Holiday Giving social graphic for HSSC with kittens in a bed, the headline Who will you sponsor this holiday, and a Donate Now button",
+      width: 1055,
+      height: 1320,
+      caption: "A holiday giving mock up I designed for HSSC.",
+    },
   },
 ];
 
@@ -64,10 +89,34 @@ export default function ClassProjects() {
                         </li>
                       ))}
                     </ul>
+                    {p.image && (
+                      <figure className="mt-8">
+                        <Image
+                          src={p.image.src}
+                          alt={p.image.alt}
+                          width={p.image.width}
+                          height={p.image.height}
+                          sizes="(min-width: 768px) 30vw, 100vw"
+                          className="h-auto w-full rounded-2xl border border-line"
+                        />
+                        <figcaption className="mt-3 text-sm text-muted">{p.image.caption}</figcaption>
+                      </figure>
+                    )}
                   </div>
                   <div>
                     <h2 className="text-2xl font-semibold md:text-3xl">{p.title}</h2>
                     <p className="mt-4 text-lg leading-relaxed text-muted">{p.body}</p>
+                    {p.link && (
+                      <a
+                        href={p.link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="label mt-6 inline-block border-b-2 border-accent pb-1 text-accent hover:opacity-80"
+                      >
+                        {p.link.label} <span aria-hidden="true">↗</span>
+                        <span className="sr-only"> (opens in a new tab)</span>
+                      </a>
+                    )}
                   </div>
                 </article>
               </Reveal>
