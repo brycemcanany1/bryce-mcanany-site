@@ -51,15 +51,15 @@ const chapters = [
     body: "That same summer I joined Premium Service Brands as a Digital Marketing Intern, auditing analytics, marketing accounts, and social media across the company's franchise brands. In August 2026 I moved into a Digital Marketing Associate role, where I build GA4 reports for individual locations and work under the Vice President of Marketing on day to day strategy.",
   },
   {
-    label: "Outside the office",
-    title: "Still on the field",
+    label: "Brotherhood",
+    title: "Outside of class",
     photo: {
       src: photos.thetaChi,
       alt: "Bryce and four of his Theta Chi roommates in blazers and cowboy hats before a fraternity horse derby event",
       caption: "With my roommates before a Theta Chi derby event. Photo by a friend.",
       aspect: "aspect-[4/5]",
     },
-    body: "I still play lacrosse in a local men's league in the summer. At JMU I've served as Recruitment Chair and now Risk Management Chair for Theta Chi, where I helped recruit more than 50 new members and earned the Phil S. Randall Award for recruitment excellence.",
+    body: "Outside of class, most of my time goes to Theta Chi and the guys I live with. Some of my closest friends at JMU are my roommates, and a lot of my best memories in college come from events like this derby. I've served as Recruitment Chair and now Risk Management Chair, where I helped recruit more than 50 new members and earned the Phil S. Randall Award for recruitment excellence.",
   },
 ];
 
