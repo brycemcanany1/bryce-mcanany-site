@@ -33,9 +33,9 @@ const projects: Project[] = [
     body: "Working as part of an agency style team, we built a full integrated marketing communications plan for a real client, Shenandoah Caverns. After researching two key audience segments, Active Suburban Families and Adventurous Young Adults, I helped develop digital and social media recommendations across paid, earned, and owned channels, and supported the campaign rationale, budget allocation, content calendars, and performance measurement plan.",
     image: {
       src: "/images/imc-shenandoah-caverns.jpg",
-      alt: "Cover slide of the Shenandoah Caverns IMC plan, showing cave formations and the text Spring 2026, Professor Canessa Collins",
-      width: 402,
-      height: 280,
+      alt: "Cover of the Shenandoah Caverns IMC plan with cave formations, the tagline Hidden Wonder, Close to Home, and the team names for MKTG 384 with Professor Canessa Collins, Spring 2026",
+      width: 816,
+      height: 1056,
       caption: "Cover of our IMC plan for Shenandoah Caverns.",
     },
     link: { href: `${site.linkedin}details/projects/`, label: "View the full project on LinkedIn" },
