@@ -15,7 +15,7 @@ const chapters = [
     photo: {
       src: photos.youthSports ?? photos.lacrosse,
       alt: "Bryce in a white Kettle Run lacrosse uniform with eye black, holding the Region 4B Boys Lacrosse Champion trophy on the field",
-      caption: "Holding the Region 4B championship trophy with my Kettle Run High School team. Photo used with permission.",
+      caption: "Holding the Region 4B championship trophy with my Kettle Run High School team. Photo by my coach.",
       aspect: "aspect-[3/4]",
     },
     body: "Sports shaped me more than anything else growing up. I played football for about seven years and lacrosse for ten, and some of my best friends today are people I met on those teams. Being part of a team taught me how to show up for the people around me, take coaching, and keep working when things don't go my way.",
