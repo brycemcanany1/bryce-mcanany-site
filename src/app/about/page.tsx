@@ -59,7 +59,7 @@ const chapters = [
       caption: "With my roommates before a Theta Chi derby event. Photo by a friend.",
       aspect: "aspect-[4/5]",
     },
-    body: "Outside of class, most of my time goes to Theta Chi and the guys I live with. Some of my closest friends at JMU are my roommates, and a lot of my best memories in college come from events like this derby. I've served as Recruitment Chair and now Risk Management Chair, where I helped recruit more than 50 new members and earned the Phil S. Randall Award for recruitment excellence.",
+    body: "When I'm not in class or at work, most of my time goes to Theta Chi and the guys I live with. Some of my closest friends at JMU are my roommates, and a lot of my best memories in college come from events like this derby. I've served as Recruitment Chair and now Risk Management Chair, where I helped recruit more than 50 new members and earned the Phil S. Randall Award for recruitment excellence.",
   },
 ];
 
