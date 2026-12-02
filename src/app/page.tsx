@@ -7,14 +7,19 @@ import { HomeCrystal, HomeMonitor } from "@/components/HomeScenes";
 import { Button, Photo, Reveal } from "@/components/ui";
 import { pageMeta, photos, site } from "@/lib/site";
 
-export const metadata = {
-  ...pageMeta(
+const homeMeta = pageMeta(
   "/",
   "Digital Marketing & Analytics",
   "Meet Bryce McAnany, a JMU Marketing senior who manages GA4 and reporting for a multi-brand franchise company. See his portfolio, study abroad story, and resume."
-),
-  // The home page shows the full name first in search results and the browser tab.
-  title: { absolute: "Bryce McAnany | Digital Marketing & Analytics" },
+);
+const homeTitle = "Bryce McAnany | Digital Marketing & Analytics";
+
+export const metadata = {
+  ...homeMeta,
+  // The home page shows the full name first in search results, the browser tab, and link previews.
+  title: { absolute: homeTitle },
+  openGraph: { ...homeMeta.openGraph, title: homeTitle },
+  twitter: { ...homeMeta.twitter, title: homeTitle },
 };
 
 const stats = [

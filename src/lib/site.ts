@@ -73,12 +73,28 @@ export const photos = {
 
 import type { Metadata } from "next";
 
+/** Link preview image for LinkedIn, Facebook, etc. (1200 x 630). */
+export const ogImage = {
+  url: "/og-image.jpg",
+  width: 1200,
+  height: 630,
+  alt: "Bryce McAnany, Digital Marketing and Analytics, JMU Marketing class of 2027",
+};
+
 /** Per-page SEO: title, meta description, canonical URL, and share preview. */
 export function pageMeta(path: string, title: string, description: string): Metadata {
   return {
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { title: `${title} | Bryce McAnany`, description, url: path },
+    openGraph: {
+      type: "website",
+      siteName: "Bryce McAnany",
+      title: `${title} | Bryce McAnany`,
+      description,
+      url: path,
+      images: [ogImage],
+    },
+    twitter: { card: "summary_large_image", title: `${title} | Bryce McAnany`, description, images: [ogImage.url] },
   };
 }

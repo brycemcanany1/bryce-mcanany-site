@@ -4,7 +4,7 @@ import { GeistMono } from "geist/font/mono";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { MotionProvider } from "@/components/MotionPref";
-import { site } from "@/lib/site";
+import { ogImage, site } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -19,8 +19,9 @@ export const metadata: Metadata = {
     title: site.title,
     description: site.description,
     url: "/",
+    images: [ogImage],
   },
-  twitter: { card: "summary_large_image", title: site.title, description: site.description },
+  twitter: { card: "summary_large_image", title: site.title, description: site.description, images: [ogImage.url] },
   // Paste the Search Console HTML tag code into this env var in Vercel to verify.
   verification: process.env.NEXT_PUBLIC_GSC_VERIFICATION
     ? { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION }
