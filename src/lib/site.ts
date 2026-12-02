@@ -60,8 +60,8 @@ export const photos = {
   presenting: "/images/presenting.jpg" as string | null,
   lacrosse: "/images/lacrosse.jpg" as string | null,
   thetaChi: "/images/theta-chi-derby.jpg" as string | null,
-  // TODO: add a JMU photo (public/images/jmu.jpg) when Bryce sends one.
-  jmu: null as string | null,
+  // Official JMU Athletics mark, used unaltered with credit.
+  jmu: "/images/jmu-duke-dog.png" as string | null,
   youthSports: "/images/lacrosse-region-champion.jpg" as string | null,
   kilic: "/images/kilic-fish-farm.jpg" as string | null,
   globalDukes: "/images/global-dukes-bodrum.jpg" as string | null,

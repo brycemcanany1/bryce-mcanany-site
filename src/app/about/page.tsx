@@ -24,7 +24,26 @@ const chapters = [
     label: "Finding my lane",
     title: "Marketing at James Madison University",
     photo: photos.jmu
-      ? { src: photos.jmu, alt: "Bryce at James Madison University", caption: "At JMU.", aspect: "aspect-[4/5]" }
+      ? {
+          src: photos.jmu,
+          alt: "James Madison University Duke Dog logo, a purple and gold bulldog wearing a crown",
+          caption: (
+            <>
+              The JMU Duke Dog. Logo courtesy of{" "}
+              <a
+                href="https://jmusports.com/sports/2020/7/2/jmu-logos-and-marks"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline underline-offset-2 hover:text-fg"
+              >
+                JMU Athletics<span className="sr-only"> (opens in a new tab)</span>
+              </a>
+              .
+            </>
+          ),
+          aspect: "aspect-[4/5]",
+          contain: true,
+        }
       : null,
     body: "At JMU I chose Marketing with a concentration in Digital Marketing. Classes like Marketing Analytics showed me that the best marketing decisions start with good data, from segmenting customers with k-means clustering to finding the promotions that actually convert. That's when analytics went from a class requirement to something I wanted to get really good at.",
   },
@@ -90,7 +109,7 @@ export default function About() {
               <div className={`grid items-center gap-10 ${c.photo ? "md:grid-cols-2" : ""}`}>
                 {c.photo && c.photo.src && (
                   <Reveal className={i % 2 ? "md:order-2" : ""}>
-                    <Photo src={c.photo.src} alt={c.photo.alt} caption={c.photo.caption} aspect={c.photo.aspect} />
+                    <Photo src={c.photo.src} alt={c.photo.alt} caption={c.photo.caption} aspect={c.photo.aspect} contain={"contain" in c.photo && c.photo.contain} />
                   </Reveal>
                 )}
                 <Reveal delay={0.1} className={c.photo ? "" : "max-w-3xl"}>

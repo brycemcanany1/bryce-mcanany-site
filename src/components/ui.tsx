@@ -70,6 +70,7 @@ export function Photo({
   aspect = "aspect-[4/5]",
   priority,
   placeholder,
+  contain,
 }: {
   src: string | null;
   alt: string;
@@ -77,10 +78,12 @@ export function Photo({
   aspect?: string;
   priority?: boolean;
   placeholder?: string;
+  /** Show the whole image without cropping (for logos). */
+  contain?: boolean;
 }) {
   return (
     <figure className="group">
-      <div className={`relative ${aspect} overflow-hidden rounded-3xl border border-line bg-surface`}>
+      <div className={`relative ${aspect} overflow-hidden rounded-3xl border border-line ${contain ? "bg-white" : "bg-surface"}`}>
         {src ? (
           <Image
             src={src}
@@ -88,7 +91,11 @@ export function Photo({
             fill
             priority={priority}
             sizes="(min-width: 1024px) 50vw, 100vw"
-            className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+            className={
+              contain
+                ? "object-contain p-12"
+                : "object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+            }
           />
         ) : (
           <div
