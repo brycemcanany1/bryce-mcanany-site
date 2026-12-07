@@ -14,7 +14,7 @@ const PersonaScene = dynamic(() => import("@/components/three/scenes").then((m) 
 
 // The three core attributes from my brand audit, each with its own 3D object.
 const personas = [
-  { key: "analyst", label: "Analyst", Icon: BarChart3, line: "Digital marketing analyst.", photo: { src: "/images/headshot.jpg", alt: "Professional headshot of Bryce McAnany in a navy blazer and red tie", caption: "Bryce McAnany" }, blurb: "I turn messy marketing data into clear next steps. Right now that means GA4 and reporting for a multi-brand home services franchisor." },
+  { key: "analyst", label: "Analyst", Icon: BarChart3, line: "Digital marketing analyst.", photo: { src: "/images/presenting.jpg", alt: "Bryce presenting his social media audit to the marketing team at Premium Service Brands", caption: "Presenting at PSB" }, blurb: "I turn messy marketing data into clear next steps. Right now that means GA4 and reporting for a multi-brand home services franchisor." },
   { key: "traveler", label: "Traveler", Icon: Compass, line: "Global perspective.", photo: { src: "/images/poseidon-statue.jpg", alt: "Bryce smiling next to a bronze Poseidon statue holding a trident on a Greek island", caption: "Greek islands, 2026" }, blurb: "Three weeks, ten Greek islands, and a week in Turkey taught me to start with the audience before the message." },
   { key: "teammate", label: "Teammate", Icon: Users, line: "Trusted teammate.", photo: { src: "/images/jmu-tailgate.jpg", alt: "Bryce in purple striped overalls with five friends at a JMU football tailgate", caption: "Game day at JMU" }, blurb: "My best work has come from groups: class teams, client projects, and the marketing team at Premium Service Brands." },
 ];
