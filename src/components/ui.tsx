@@ -160,23 +160,38 @@ export function LinkCard({
   title,
   children,
   level = "h3",
+  image,
 }: {
   href: string;
   title: string;
   children: ReactNode;
   level?: "h2" | "h3";
+  /** Optional photo shown at the top of the card. */
+  image?: { src: string; alt: string; position?: string };
 }) {
   const H = level;
   return (
     <Link
       href={href}
-      className="group flex h-full flex-col justify-between rounded-3xl border border-line bg-surface p-7 transition-colors hover:border-accent"
+      className="group flex h-full flex-col justify-between overflow-hidden rounded-3xl border border-line bg-surface transition-colors hover:border-accent"
     >
-      <div>
+      {image && (
+        <div className="relative aspect-[16/10] overflow-hidden">
+          <Image
+            src={image.src}
+            alt={image.alt}
+            fill
+            sizes="(min-width: 768px) 50vw, 100vw"
+            className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+            style={{ objectPosition: image.position ?? "center" }}
+          />
+        </div>
+      )}
+      <div className="p-7 pb-0">
         <H className="text-xl font-semibold">{title}</H>
         <p className="mt-3 leading-relaxed text-muted">{children}</p>
       </div>
-      <span className="mt-6 text-sm font-semibold text-accent">
+      <span className="mt-6 px-7 pb-7 text-sm font-semibold text-accent">
         Explore <span aria-hidden="true" className="inline-block transition-transform group-hover:translate-x-1">→</span>
       </span>
     </Link>

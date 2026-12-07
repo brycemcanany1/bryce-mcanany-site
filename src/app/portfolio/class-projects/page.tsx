@@ -45,6 +45,13 @@ const projects: Project[] = [
     title: "Consumer behavior across Greece and Turkey",
     tags: ["Field research", "Service encounters", "Cultural values"],
     body: "During my study abroad program led by Professor Tim Ozcan and Professor Eliz Ozcan, I documented and analyzed service encounters across multiple industries in the Greek islands and Bodrum, Turkey to find cross-cultural gaps in customer experience. I compared the United States, Greece, and Turkey on competitive versus cooperative and masculine versus feminine values, and presented the findings before and after the trip.",
+    image: {
+      src: "/images/ruins-group-turkey.jpg",
+      alt: "Bryce and the MKTG 385 study abroad class standing among ancient stone columns in Turkey",
+      width: 1600,
+      height: 900,
+      caption: "Our MKTG 385 class on a site visit in Turkey. Photo by a classmate.",
+    },
   },
   {
     course: "MKTG 410 · Social Media Marketing · Fall 2026",

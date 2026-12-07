@@ -1,7 +1,8 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { motion, useScroll, useTransform } from "framer-motion";
+import Image from "next/image";
+import { AnimatePresence, motion, useScroll, useTransform } from "framer-motion";
 import { useStill } from "@/components/MotionPref";
 import { BarChart3, Compass, Users } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
@@ -13,9 +14,9 @@ const PersonaScene = dynamic(() => import("@/components/three/scenes").then((m) 
 
 // The three core attributes from my brand audit, each with its own 3D object.
 const personas = [
-  { key: "analyst", label: "Analyst", Icon: BarChart3, line: "Digital marketing analyst.", blurb: "I turn messy marketing data into clear next steps. Right now that means GA4 and reporting for a multi-brand home services franchisor." },
-  { key: "traveler", label: "Traveler", Icon: Compass, line: "Global perspective.", blurb: "Three weeks, ten Greek islands, and a week in Turkey taught me to start with the audience before the message." },
-  { key: "teammate", label: "Teammate", Icon: Users, line: "Trusted teammate.", blurb: "My best work has come from groups: class teams, client projects, and the marketing team at Premium Service Brands." },
+  { key: "analyst", label: "Analyst", Icon: BarChart3, line: "Digital marketing analyst.", photo: { src: "/images/headshot.jpg", alt: "Professional headshot of Bryce McAnany in a navy blazer and red tie", caption: "Bryce McAnany" }, blurb: "I turn messy marketing data into clear next steps. Right now that means GA4 and reporting for a multi-brand home services franchisor." },
+  { key: "traveler", label: "Traveler", Icon: Compass, line: "Global perspective.", photo: { src: "/images/poseidon-statue.jpg", alt: "Bryce smiling next to a bronze Poseidon statue holding a trident on a Greek island", caption: "Greek islands, 2026" }, blurb: "Three weeks, ten Greek islands, and a week in Turkey taught me to start with the audience before the message." },
+  { key: "teammate", label: "Teammate", Icon: Users, line: "Trusted teammate.", photo: { src: "/images/jmu-tailgate.jpg", alt: "Bryce in purple striped overalls with five friends at a JMU football tailgate", caption: "Game day at JMU" }, blurb: "My best work has come from groups: class teams, client projects, and the marketing team at Premium Service Brands." },
 ];
 
 export default function HomeHero() {
@@ -53,6 +54,25 @@ export default function HomeHero() {
           </LazyCanvas>
         </div>
       </motion.div>
+
+      {/* Persona photo: changes with the selected side of Bryce (desktop). */}
+      <div className="pointer-events-none absolute bottom-20 right-8 z-20 hidden w-56 md:block lg:right-16 lg:w-64 xl:right-24">
+        <AnimatePresence mode="wait" initial={false}>
+          <motion.figure
+            key={p.key}
+            initial={reduce ? false : { opacity: 0, y: 16, rotate: 2 }}
+            animate={{ opacity: 1, y: 0, rotate: 2 }}
+            exit={reduce ? { opacity: 0 } : { opacity: 0, y: -12, rotate: 2 }}
+            transition={{ duration: reduce ? 0 : 0.45 }}
+            className="rounded-2xl border border-line bg-surface p-2 shadow-2xl"
+          >
+            <div className="relative aspect-[4/5] overflow-hidden rounded-xl">
+              <Image src={p.photo.src} alt={p.photo.alt} fill priority sizes="256px" className="object-cover" />
+            </div>
+            <figcaption className="label px-1 pb-1 pt-3 !text-[0.65rem] text-muted">{p.photo.caption}</figcaption>
+          </motion.figure>
+        </AnimatePresence>
+      </div>
 
       {/* HUD frame lines, like a viewfinder */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-4 z-10 hidden md:block">

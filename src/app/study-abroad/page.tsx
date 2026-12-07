@@ -129,12 +129,20 @@ export default function StudyAbroad() {
       <Section className="pt-0">
         <div className="grid gap-6 md:grid-cols-2">
           <Reveal>
-            <LinkCard href="/study-abroad/greek-islands" title="The Greek Islands">
+            <LinkCard
+              href="/study-abroad/greek-islands"
+              title="The Greek Islands"
+              image={{ src: "/images/scooters-greece.jpg", alt: "Bryce and friends on scooters along the sea wall on a Greek island, with a Greek flag flying", position: "50% 70%" }}
+            >
               Patmos, Symi, and the rest of the islands we explored by boat.
             </LinkCard>
           </Reveal>
           <Reveal delay={0.1}>
-            <LinkCard href="/study-abroad/bodrum" title="Bodrum, Turkey">
+            <LinkCard
+              href="/study-abroad/bodrum"
+              title="Bodrum, Turkey"
+              image={{ src: "/images/global-dukes-terrace.jpg", alt: "The JMU Global Dukes study abroad group holding a JMU banner on a terrace overlooking the sea in Turkey", position: "50% 60%" }}
+            >
               Our final week, and what changed when we crossed into a new culture.
             </LinkCard>
           </Reveal>

@@ -1,6 +1,6 @@
 import ShareButtons from "@/components/ShareButtons";
 import { LinkCard, PageHeader, Reveal, Section } from "@/components/ui";
-import { pageMeta } from "@/lib/site";
+import { pageMeta, photos } from "@/lib/site";
 
 export const metadata = pageMeta(
   "/portfolio",
@@ -24,13 +24,23 @@ export default function Portfolio() {
       <Section>
         <div className="grid gap-6 md:grid-cols-2">
           <Reveal>
-            <LinkCard level="h2" href="/portfolio/class-projects" title="JMU Class Projects">
+            <LinkCard
+              level="h2"
+              href="/portfolio/class-projects"
+              title="JMU Class Projects"
+              image={{ src: "/images/harrisonburg-backpack.jpg", alt: "Bryce with his backpack on a sunny street in downtown Harrisonburg", position: "50% 55%" }}
+            >
               Four projects from Marketing Analytics, Consumer Behavior, IMC, and Social Media Marketing, each with
               a short write up on what I did and what I learned.
             </LinkCard>
           </Reveal>
           <Reveal delay={0.1}>
-            <LinkCard level="h2" href="/portfolio/internship" title="Premium Service Brands">
+            <LinkCard
+              level="h2"
+              href="/portfolio/internship"
+              title="Premium Service Brands"
+              image={photos.presenting ? { src: photos.presenting, alt: "Bryce presenting his social media audit to the marketing team at Premium Service Brands" } : undefined}
+            >
               From intern to Digital Marketing Associate: GTM and GA4 audits, account recovery, a YouTube playbook
               for owners, and my final presentation, From Audit to Action.
             </LinkCard>
