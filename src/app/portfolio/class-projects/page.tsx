@@ -25,6 +25,13 @@ const projects: Project[] = [
     title: "Customer segmentation for Buhi Supply Co.",
     tags: ["k-means clustering", "Segmentation", "Email marketing"],
     body: "For Buhi Supply Co., a bag and backpack retailer, I applied k-means cluster analysis to customer survey data to identify and profile distinct segments based on purchasing behavior and demographics. I turned those insights into segment profiles with targeted email marketing recommendations for each buyer group, and analyzed promotional messaging data to find the top performing categories by conversion rate.",
+    image: {
+      src: "/images/stukent-analytics-certificate.jpg",
+      alt: "Stukent Certificate of Completion awarded to Bryce McAnany for the Marketing Analytics Simternship, completed May 10, 2026",
+      width: 1200,
+      height: 927,
+      caption: "My Stukent Marketing Analytics Simternship certificate, earned through the Buhi Supply Co. simulation.",
+    },
   },
   {
     course: "MKTG 384 · Integrated Marketing Communications · Spring 2026",
