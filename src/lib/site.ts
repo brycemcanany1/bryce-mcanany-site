@@ -23,7 +23,7 @@ export const site = {
   // Paste the Formspree form ID here (or set NEXT_PUBLIC_FORMSPREE_ID in Vercel).
   formspreeId: process.env.NEXT_PUBLIC_FORMSPREE_ID || "xbgoenjv",
   // Paste the YouTube video ID (the part after v=) once the video is uploaded.
-  youtubeId: process.env.NEXT_PUBLIC_YOUTUBE_ID || "",
+  youtubeId: process.env.NEXT_PUBLIC_YOUTUBE_ID || "1XNcmtOIrwA",
   resumePath: "/resume.pdf",
 };
 

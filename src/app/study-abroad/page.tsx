@@ -128,7 +128,7 @@ export default function StudyAbroad() {
           <Eyebrow>Video</Eyebrow>
           <h2 className="text-3xl font-semibold tracking-tight md:text-4xl">Watch the recap</h2>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted">
-            A short recap of the trip, from the first island to our last night in Bodrum.
+            A short recap I made of the trip, from boarding the Love Boat in Bodrum to our last sunset in Turkey.
           </p>
           <div className="mt-8 aspect-video overflow-hidden rounded-3xl border border-line bg-surface">
             {site.youtubeId ? (
@@ -145,6 +145,10 @@ export default function StudyAbroad() {
               </div>
             )}
           </div>
+          <p className="mt-4 text-sm text-muted">
+            Photos and video by Bryce McAnany and fellow JMU Global Dukes students, used with permission. Music:
+            &ldquo;Over My Dead Body (Piano Version)&rdquo; by Pianostalgia FM, originally performed by Drake.
+          </p>
         </Reveal>
       </Section>
 
