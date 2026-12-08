@@ -52,6 +52,7 @@ const projects: Project[] = [
       height: 900,
       caption: "Our MKTG 385 class on a site visit in Turkey. Photo by a classmate.",
     },
+    link: { href: "/docs/mktg385-post-travel-presentation.pdf", label: "View our post-travel presentation (PDF)" },
   },
   {
     course: "MKTG 410 · Social Media Marketing · Fall 2026",
