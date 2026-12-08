@@ -76,6 +76,16 @@ const projects: Project[] = [
   },
 ];
 
+// Certifications, each with its certificate image (cropped to the certificate).
+const certifications = [
+  { name: "Google Analytics Certification", issuer: "Google Skillshop", date: "July 2026", src: "/images/certs/google-analytics.jpg", w: 1200, h: 925 },
+  { name: "Google Ads Search Certification", issuer: "Google Skillshop", date: "August 2026", src: "/images/certs/google-ads-search.jpg", w: 1200, h: 925 },
+  { name: "AI-Powered Performance Ads Certification", issuer: "Google Skillshop", date: "September 2026", src: "/images/certs/google-ai-performance-ads.jpg", w: 1200, h: 925 },
+  { name: "Digital Marketing Certification", issuer: "HubSpot Academy", date: "March 2026", src: "/images/certs/hubspot-digital-marketing.jpg", w: 1140, h: 880 },
+  { name: "AEO Fundamentals Certification", issuer: "HubSpot Academy", date: "October 2026", src: "/images/certs/hubspot-aeo.jpg", w: 1140, h: 880 },
+  { name: "Marketing Analytics Simternship", issuer: "Stukent", date: "May 2026", src: "/images/certs/stukent-analytics.jpg", w: 1200, h: 927 },
+];
+
 export default function ClassProjects() {
   return (
     <>
@@ -138,6 +148,38 @@ export default function ClassProjects() {
             </li>
           ))}
         </ol>
+
+        <section aria-labelledby="certs-title" className="mt-24">
+          <Reveal>
+            <h2 id="certs-title" className="text-3xl font-semibold tracking-tight md:text-4xl">Certifications</h2>
+            <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted">
+              Certifications I&apos;ve earned alongside my coursework, from Google, HubSpot, and Stukent.
+            </p>
+          </Reveal>
+          <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {certifications.map((c) => (
+              <li key={c.name}>
+                <figure className="h-full overflow-hidden rounded-3xl border border-line bg-surface">
+                  <Image
+                    src={c.src}
+                    alt={`${c.issuer} certificate awarded to Bryce McAnany for the ${c.name}, ${c.date}`}
+                    width={c.w}
+                    height={c.h}
+                    sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                    className="h-auto w-full bg-white"
+                  />
+                  <figcaption className="p-5">
+                    <p className="font-semibold">{c.name}</p>
+                    <p className="mt-1 text-sm text-muted">
+                      {c.issuer} · {c.date}
+                    </p>
+                  </figcaption>
+                </figure>
+              </li>
+            ))}
+          </ul>
+        </section>
+
         <div className="mt-14 flex flex-wrap items-center justify-between gap-6">
           <Button href="/portfolio/internship">Next: my internship work</Button>
           <ShareButtons path="/portfolio/class-projects" title="Bryce McAnany's JMU class projects" />

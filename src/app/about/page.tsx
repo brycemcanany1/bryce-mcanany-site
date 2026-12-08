@@ -82,13 +82,6 @@ const chapters = [
   },
 ];
 
-const certifications = [
-  "Google Analytics Certification",
-  "Google Ads Search Professional Certification",
-  "HubSpot Digital Marketing Certification",
-  "Stukent Marketing Analytics Simternship Certificate",
-];
-
 export default function About() {
   return (
     <>
@@ -122,19 +115,6 @@ export default function About() {
             </li>
           ))}
         </ol>
-      </Section>
-
-      <Section className="pt-0">
-        <Reveal className="rounded-3xl border border-line bg-surface p-10 md:p-14">
-          <h2 className="text-2xl font-semibold md:text-4xl">Certifications</h2>
-          <ul className="mt-6 grid gap-3 sm:grid-cols-2">
-            {certifications.map((c) => (
-              <li key={c} className="rounded-2xl border border-line px-5 py-4 text-muted">
-                {c}
-              </li>
-            ))}
-          </ul>
-        </Reveal>
       </Section>
 
       <Section className="pt-0">
