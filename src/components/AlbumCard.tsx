@@ -44,7 +44,7 @@ export default function AlbumCard({
             aria-hidden="true"
             className="absolute inset-0 overflow-hidden rounded-2xl border border-line [backface-visibility:hidden]"
           >
-            <Image src={src} alt="" fill sizes="(min-width: 1024px) 16vw, (min-width: 640px) 30vw, 45vw" className="object-cover" />
+            <Image src={src} alt="" fill sizes="(min-width: 768px) 256px, (min-width: 640px) 30vw, 45vw" className="object-cover" />
             <span className="absolute bottom-2 right-2 flex items-center gap-1 rounded-full bg-ink/75 px-2 py-1 text-[0.65rem] text-fg opacity-90 backdrop-blur">
               <RotateCw className="h-3 w-3" /> Flip
             </span>
@@ -55,10 +55,10 @@ export default function AlbumCard({
             aria-hidden={!flipped}
             className="absolute inset-0 flex flex-col overflow-y-auto rounded-2xl border border-accent/60 bg-surface p-4 text-left [backface-visibility:hidden] [transform:rotateY(180deg)]"
           >
-            <span className="label block !text-[0.6rem] text-accent">
+            <span className="label block !text-[0.65rem] text-accent">
               {artist} · {year}
             </span>
-            <span className="mt-2 block text-xs leading-relaxed text-muted">{about}</span>
+            <span className="mt-2 block text-sm leading-relaxed text-muted">{about}</span>
           </span>
         </span>
       </button>

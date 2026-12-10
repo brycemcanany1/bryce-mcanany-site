@@ -129,10 +129,10 @@ export default function About() {
 
       <Section className="pt-0">
         <Reveal>
-          <h2 className="text-2xl font-semibold md:text-4xl">Some of my top albums</h2>
+          <h2 className="text-2xl font-semibold md:text-4xl">Some of my Top Albums</h2>
           <p className="mt-3 text-muted">Tap a cover to flip it.</p>
         </Reveal>
-        <ul className="mt-8 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-6">
+        <ul className="mt-8 grid max-w-3xl grid-cols-2 gap-6 sm:grid-cols-3">
           {albums.map((a) => (
             <li key={a.title}>
               <AlbumCard {...a} />
