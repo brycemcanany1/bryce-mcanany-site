@@ -89,7 +89,7 @@ export default function StudyAbroad() {
                   key={t.place}
                   className={`rounded-3xl border border-line p-7 ${i === 0 ? "bg-[#14b8a6]/10" : "bg-[#f5b83d]/10"}`}
                 >
-                  <div className={i === 0 ? "grid items-center gap-6 lg:grid-cols-[1fr_1.1fr]" : undefined}>
+                  <div className={i === 0 ? "grid items-start gap-6 lg:grid-cols-[1fr_1.1fr]" : undefined}>
                     <div>
                       <p className="text-sm font-semibold text-fg">{t.weeks}</p>
                       <p className="mt-1 text-2xl font-semibold">{t.place}</p>
@@ -109,6 +109,23 @@ export default function StudyAbroad() {
                         </div>
                         <figcaption className="mt-3 text-sm text-muted">
                           The Love Boat, our home for two weeks in the Greek islands. Photo by Bryce McAnany.
+                        </figcaption>
+                      </figure>
+                    )}
+                    {i === 1 && (
+                      <figure className="mt-6">
+                        <div className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-line">
+                          <Image
+                            src="/images/bodrum-rug-weaving.jpg"
+                            alt="A woman hand weaving a Turkish rug on a loom, with balls of colorful yarn hanging above her"
+                            fill
+                            sizes="(min-width: 768px) 30vw, 90vw"
+                            className="object-cover"
+                            style={{ objectPosition: "50% 38%" }}
+                          />
+                        </div>
+                        <figcaption className="mt-3 text-sm text-muted">
+                          A hand weaving demonstration in Bodrum, where a local craft doubles as the sales pitch. Photo by Bryce McAnany.
                         </figcaption>
                       </figure>
                     )}
