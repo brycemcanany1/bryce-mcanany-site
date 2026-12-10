@@ -1,5 +1,6 @@
 import ShareButtons from "@/components/ShareButtons";
 import { Button, Eyebrow, PageHeader, Photo, Reveal, Section } from "@/components/ui";
+import AlbumCard from "@/components/AlbumCard";
 import { pageMeta, photos } from "@/lib/site";
 
 export const metadata = pageMeta(
@@ -82,6 +83,15 @@ const chapters = [
   },
 ];
 
+const albums = [
+  { src: "/images/albums/iceman.jpg", title: "ICEMAN", artist: "Drake", year: "2026", about: "Drake's ninth studio album, released May 15, 2026 after a rollout that froze the release date inside a giant block of ice in Toronto. It dropped alongside two other albums, with \u201cJanice STFU\u201d as one of the standouts." },
+  { src: "/images/albums/luv-is-rage-2.jpg", title: "Luv Is Rage 2", artist: "Lil Uzi Vert", year: "2017", about: "Lil Uzi Vert's debut studio album. It debuted at No. 1 on the Billboard 200 and includes \u201cXO Tour Llif3\u201d and \u201cThe Way Life Goes.\u201d" },
+  { src: "/images/albums/rodeo.jpg", title: "Rodeo", artist: "Travis Scott", year: "2015", about: "Travis Scott's debut studio album, with T.I. narrating between songs. It's the album with \u201cAntidote\u201d and \u201c3500.\u201d" },
+  { src: "/images/albums/motion.jpg", title: "Motion", artist: "Calvin Harris", year: "2014", about: "Calvin Harris's fourth studio album, full of summer dance hits like \u201cSummer,\u201d \u201cBlame,\u201d and \u201cOutside.\u201d" },
+  { src: "/images/albums/khaled-khaled.jpg", title: "KHALED KHALED", artist: "DJ Khaled", year: "2021", about: "DJ Khaled's twelfth studio album, named after himself. It features \u201cEvery Chance I Get\u201d with Lil Baby and Lil Durk and \u201cPopstar\u201d with Drake." },
+  { src: "/images/albums/eternal-atake.jpg", title: "Eternal Atake", artist: "Lil Uzi Vert", year: "2020", about: "Lil Uzi Vert's second studio album, a space themed concept album that debuted at No. 1. The deluxe version added a whole second album, Lil Uzi Vert vs. the World 2." },
+];
+
 export default function About() {
   return (
     <>
@@ -115,6 +125,20 @@ export default function About() {
             </li>
           ))}
         </ol>
+      </Section>
+
+      <Section className="pt-0">
+        <Reveal>
+          <h2 className="text-2xl font-semibold md:text-4xl">Some of my top albums</h2>
+          <p className="mt-3 text-muted">Tap a cover to flip it.</p>
+        </Reveal>
+        <ul className="mt-8 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-6">
+          {albums.map((a) => (
+            <li key={a.title}>
+              <AlbumCard {...a} />
+            </li>
+          ))}
+        </ul>
       </Section>
 
       <Section className="pt-0">
