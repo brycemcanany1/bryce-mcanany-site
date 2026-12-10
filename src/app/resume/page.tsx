@@ -6,7 +6,7 @@ import { Download } from "lucide-react";
 export const metadata = pageMeta(
   "/resume",
   "Resume",
-  "View or download Bryce McAnany's resume: Marketing student at James Madison University with digital analytics internship experience and a Google Analytics certification."
+  "View or download Bryce McAnany's resume: JMU Marketing senior with digital analytics experience and Google Analytics, Google Ads, and HubSpot certifications."
 );
 
 export default function Resume() {

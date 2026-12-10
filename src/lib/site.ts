@@ -5,7 +5,7 @@ export const site = {
   name: "Bryce McAnany",
   title: "Bryce McAnany | Digital Marketing & Analytics",
   description:
-    "Bryce McAnany is a senior Marketing student at James Madison University focused on digital marketing and analytics, with internship experience running GA4 and reporting for a multi-brand franchise company.",
+    "Bryce McAnany is a JMU Marketing senior focused on digital marketing and analytics, running GA4 and reporting for a multi-brand franchise company.",
   // Set NEXT_PUBLIC_SITE_URL in Vercel once the final domain is chosen.
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://bryce-mcanany-site.vercel.app",
   keywords: [

@@ -6,7 +6,7 @@ import { pageMeta, site } from "@/lib/site";
 export const metadata = pageMeta(
   "/portfolio/class-projects",
   "JMU Class Projects",
-  "Marketing class projects by Bryce McAnany at James Madison University, including Buhi Supply Co. customer segmentation, a Shenandoah Caverns IMC campaign, cross-cultural consumer research, and a nonprofit social media strategy."
+  "JMU Marketing projects by Bryce McAnany: Buhi customer segmentation, a Shenandoah Caverns IMC plan, cross-cultural research, and his certifications."
 );
 
 // Each project needs a descriptive paragraph (rubric). Image and link are optional.

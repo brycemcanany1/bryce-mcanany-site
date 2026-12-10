@@ -5,7 +5,7 @@ import { pageMeta, photos } from "@/lib/site";
 export const metadata = pageMeta(
   "/study-abroad/bodrum",
   "Bodrum, Turkey",
-  "Bryce McAnany's final week of study abroad in Bodrum, Turkey: visiting the Kilic fish farm, the Bodrum Chamber of Commerce, and seeing how Turkish businesses market themselves."
+  "Bryce McAnany's week in Bodrum, Turkey: the Kilic fish farm, the Bodrum Chamber of Commerce, and how Turkish businesses market themselves."
 );
 
 export default function Bodrum() {

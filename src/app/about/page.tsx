@@ -6,7 +6,7 @@ import { pageMeta, photos } from "@/lib/site";
 export const metadata = pageMeta(
   "/about",
   "About Me",
-  "The story behind Bryce McAnany: growing up playing football and lacrosse in Warrenton, Virginia, studying Marketing at James Madison University, and building a career in digital marketing."
+  "The story behind Bryce McAnany: lacrosse and football in Warrenton, Virginia, Marketing at James Madison University, and a career in digital marketing."
 );
 
 const chapters = [

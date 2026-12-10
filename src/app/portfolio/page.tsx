@@ -5,7 +5,7 @@ import { pageMeta, photos } from "@/lib/site";
 export const metadata = pageMeta(
   "/portfolio",
   "Portfolio",
-  "Bryce McAnany's marketing portfolio: JMU class projects in analytics, IMC, and social media strategy, plus internship work in GA4 and reporting at Premium Service Brands."
+  "Bryce McAnany's marketing portfolio: JMU class projects in analytics, IMC, and social media, plus GA4 and reporting work at Premium Service Brands."
 );
 
 export default function Portfolio() {

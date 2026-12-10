@@ -5,7 +5,7 @@ import { pageMeta, photos } from "@/lib/site";
 export const metadata = pageMeta(
   "/portfolio/internship",
   "Premium Service Brands",
-  "Bryce McAnany's work at Premium Service Brands, from Digital Marketing Intern to Digital Marketing Associate: GA4 and GTM audits, account recovery, social media strategy, and location reporting."
+  "Bryce McAnany's work at Premium Service Brands, from intern to Digital Marketing Associate: GA4 and GTM audits, social media strategy, and reporting."
 );
 
 const roles = [
